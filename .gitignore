@@ -1,0 +1,19 @@
+# Node modules
+node_modules/
+
+# Variables de entorno (NUNCA subir esto a git)
+.env
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db

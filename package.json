@@ -1,0 +1,17 @@
+{
+  "name": "telegram_messages",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "test": "node test-local.js",
+    "start": "node src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "node-fetch": "^2.7.0",
+    "dotenv": "^16.4.5"
+  }
+}
